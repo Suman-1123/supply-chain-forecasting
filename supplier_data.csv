@@ -1,0 +1,5 @@
+supplier,lead_time_days,cost_per_unit,delay_rate
+Supplier-X,10,10.5,0.05
+Supplier-Y,15,11.0,0.1
+Supplier-Z,8,10.0,0.02
+Supplier-W,12,11.5,0.07
